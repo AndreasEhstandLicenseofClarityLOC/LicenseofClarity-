@@ -1,14 +1,16 @@
 # License of Clarity (LOC)
 
-The License of Clarity is an independent legal and philosophical methodology for creating transparent, human-centered licensing frameworks. This repository contains the foundational whitepaper and supporting materials.
+The License of Clarity is an **author-developed** legal-philosophical methodology proposal for transparent, human-centered licensing. This repository contains the author's whitepaper and supporting materials.
+
+> **Scientific / legal status.** This is an **author-developed** methodology proposal. It is **not peer-reviewed**, not a legal opinion, and not legal advice. Terms like "methodology", "framework" or "protocol" describe author-developed constructs, not externally validated results or enforceable legal instruments.
 
 ---
 
 ## Overview
 
-The License of Clarity (LOC) represents a systematic approach to licensing that prioritizes clarity, fairness, and human agency over restrictive legal language. It documents concepts, principles, and frameworks emerging from independent legal and philosophical research.
+The License of Clarity (LOC) is an author-developed approach to licensing that prioritizes clarity, fairness, and human agency over restrictive legal language. It documents author-developed concepts, principles, and proposals. Not peer-reviewed. Not legal advice.
 
-No product. No prescriptions. A foundational methodology.
+No product. No prescriptions. A self-documented methodology proposal.
 
 ## Contents
 
@@ -36,5 +38,13 @@ Author: Andreas Ehstand · [ORCID 0009-0006-3773-7796](https://orcid.org/0009-00
 ---
 
 *Bound by the **Ethical Disclaimer §1–§20** ([`DISCLAIMER.md`](DISCLAIMER.md)) and the repository license. Contact and provider: [`IMPRESSUM.md`](IMPRESSUM.md).*
+
+---
+
+### Scientific status
+
+All material in this repository is **author-developed and self-documented**. Content is timestamped via DOI deposits on Zenodo (priority claim). It is **not peer-reviewed** and not legal advice. References to "methodology", "framework" or "protocol" describe author-developed constructs — not externally confirmed scientific or legal results.
+
+---
 
 *"New words 4 new worlds. Stay human."*
