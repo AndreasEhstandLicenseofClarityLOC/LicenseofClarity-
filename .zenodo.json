@@ -1,0 +1,36 @@
+{
+  "title": "License of Clarity (LOC) — Methodology Working Notes",
+  "description": "Author-developed, self-documented legal-philosophical methodology proposal for transparent, human-centered licensing. Author-developed working notes; not peer-reviewed; not legal advice. Bound by the Ethical Disclaimer (sections 1 to 20). Metadata-refinement convention applies.",
+  "upload_type": "publication",
+  "publication_type": "workingpaper",
+  "access_right": "restricted",
+  "license": "CC-BY-NC-ND-4.0",
+  "creators": [
+    {
+      "name": "Ehstand, Andreas",
+      "orcid": "0009-0006-3773-7796",
+      "affiliation": "Augmanitai Research Programme"
+    }
+  ],
+  "keywords": [
+    "License of Clarity",
+    "licensing methodology",
+    "human-centered licensing",
+    "terminology",
+    "AUGMANITAI"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.20161494",
+      "relation": "isPartOf",
+      "scheme": "doi",
+      "resource_type": "publication-workingpaper"
+    },
+    {
+      "identifier": "10.5281/zenodo.20696419",
+      "relation": "isReferencedBy",
+      "scheme": "doi"
+    }
+  ],
+  "notes": "Author-developed methodology proposal. Not peer-reviewed. Not legal advice. AI-assisted content; reviewed and validated by the human author (EU AI Act Art. 50 transparency)."
+}
