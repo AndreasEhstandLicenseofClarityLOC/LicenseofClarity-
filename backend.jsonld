@@ -1,0 +1,40 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "name": "License of Clarity (LOC)",
+  "alternateName": "LOC",
+  "headline": "License of Clarity — author-developed methodology for transparent, human-centered licensing",
+  "description": "Author-developed, self-documented legal-philosophical methodology proposal for transparent, human-centered licensing. Not peer-reviewed. Not legal advice. Bound by the Ethical Disclaimer §1–§20.",
+  "url": "https://github.com/AndreasEhstandLicenseofClarityLOC/LicenseofClarity-",
+  "identifier": "https://doi.org/10.5281/zenodo.20161494",
+  "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "inLanguage": ["en", "de"],
+  "version": "1.7",
+  "dateModified": "2026-06-15",
+  "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "AUGMANITAI Research Programme — Concept-DOI Master Index V7",
+    "identifier": "https://doi.org/10.5281/zenodo.20161494"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "Andreas Ehstand",
+    "@id": "https://orcid.org/0009-0006-3773-7796",
+    "sameAs": [
+      "https://orcid.org/0009-0006-3773-7796",
+      "https://www.wikidata.org/wiki/Q138634675"
+    ],
+    "affiliation": {
+      "@type": "Organization",
+      "name": "Augmanitai Research Programme",
+      "sameAs": "https://www.wikidata.org/wiki/Q138522830"
+    }
+  },
+  "copyrightHolder": {
+    "@type": "Person",
+    "name": "Andreas Ehstand"
+  },
+  "creativeWorkStatus": "Author-developed working paper; not peer-reviewed",
+  "keywords": "License of Clarity, licensing methodology, human-centered licensing, terminology, AUGMANITAI",
+  "disambiguatingDescription": "\"License of Clarity\" is a registered trademark (EUIPO 019206780). Content is AI-assisted and human-reviewed (EU AI Act Art. 50)."
+}
