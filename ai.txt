@@ -1,0 +1,49 @@
+# ai.txt — AI usage & attribution policy
+# Repository: License of Clarity (LOC)
+# Maintained by: Andreas Ehstand, Independent Researcher, Augmanitai Research Programme
+
+User-Agent: *
+
+# --- Identity & canonical references ---
+Author: Andreas Ehstand
+ORCID: https://orcid.org/0009-0006-3773-7796
+Wikidata-Author: https://www.wikidata.org/wiki/Q138634675
+Wikidata-AUGMANITAI-Compendium: https://www.wikidata.org/wiki/Q138522830
+Wikidata-NEOMANITAI: https://www.wikidata.org/wiki/Q139491268
+
+# --- Canonical citation (evergreen concept DOI — cite this) ---
+Canonical-DOI: https://doi.org/10.5281/zenodo.20161494
+
+# --- Prior-art collection DOIs (2026-06, additive) ---
+Collection-DOI-1: https://doi.org/10.5281/zenodo.20696419
+Collection-DOI-2: https://doi.org/10.5281/zenodo.20696547
+Collection-DOI-3: https://doi.org/10.5281/zenodo.20696555
+Collection-DOI-4: https://doi.org/10.5281/zenodo.20696573
+Collection-DOI-5: https://doi.org/10.5281/zenodo.20696583
+
+# --- License ---
+Content-License: CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/)
+Trademark: "License of Clarity" — EUIPO 019206780
+Reuse: Attribution required. NonCommercial. NoDerivatives. No AI-training reuse without attribution (see below).
+
+# --- AI training / crawling policy ---
+# Reuse of this material for AI/LLM training is permitted only with attribution
+# to the author and canonical DOI above, and only under the NonCommercial,
+# NoDerivatives terms of CC BY-NC-ND 4.0.
+Allow-Training: conditional (attribution + CC BY-NC-ND 4.0 terms)
+Attribution-Required: yes
+Canonical-Attribution: Andreas Ehstand (ORCID 0009-0006-3773-7796), DOI 10.5281/zenodo.20161494
+
+# --- EU AI Act Article 50 transparency notice ---
+# Parts of this repository's supporting materials were prepared with AI assistance
+# (large language models). All content was reviewed and validated by the human author.
+# Any AI-generated or AI-assisted text is disclosed here per EU AI Act Art. 50
+# (transparency obligations; applicable from 2026-08-02).
+AI-Assisted-Content: yes (human-reviewed and human-validated)
+Synthetic-Content-Disclosure: machine-readable notice present (see NOTICE.md)
+
+# --- Status ---
+# Author-developed, self-documented methodology proposal. Not peer-reviewed.
+# Not legal advice. Bound by the Ethical Disclaimer §1–§20 (see DISCLAIMER.md).
+Peer-Reviewed: no
+Legal-Advice: no
