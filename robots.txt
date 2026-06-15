@@ -1,0 +1,9 @@
+# robots.txt — License of Clarity (LOC)
+# Static content repository / GitHub Pages. No tracking, no cookies, no analytics.
+
+User-agent: *
+Allow: /
+
+# AI usage and attribution policy: see /ai.txt and /llms.txt
+# Sitemap
+Sitemap: https://andreasehstandlicenseofclarityloc.github.io/LicenseofClarity-/sitemap.xml
