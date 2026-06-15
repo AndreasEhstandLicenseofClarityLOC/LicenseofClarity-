@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it using the canonical concept DOI below."
+title: "License of Clarity (LOC)"
+abstract: >-
+  Author-developed, self-documented legal-philosophical methodology proposal
+  for transparent, human-centered licensing. Not peer-reviewed. Not legal advice.
+  Bound by the Ethical Disclaimer §1–§20.
+type: dataset
+authors:
+  - family-names: "Ehstand"
+    given-names: "Andreas"
+    orcid: "https://orcid.org/0009-0006-3773-7796"
+    affiliation: "Augmanitai Research Programme (Independent Researcher)"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.20161494"
+    description: "Canonical concept DOI (evergreen) — preferred citation."
+  - type: doi
+    value: "10.5281/zenodo.20696419"
+    description: "Prior-art collection 1/5."
+keywords:
+  - "License of Clarity"
+  - "licensing methodology"
+  - "human-centered licensing"
+  - "terminology"
+  - "AUGMANITAI"
+license: "CC-BY-NC-ND-4.0"
+repository-code: "https://github.com/AndreasEhstandLicenseofClarityLOC/LicenseofClarity-"
+url: "https://doi.org/10.5281/zenodo.20161494"
+version: "1.7"
+date-released: "2026-06-15"
+preferred-citation:
+  type: report
+  title: "License of Clarity — White Paper"
+  authors:
+    - family-names: "Ehstand"
+      given-names: "Andreas"
+      orcid: "https://orcid.org/0009-0006-3773-7796"
+  doi: "10.5281/zenodo.20161494"
+  year: 2026
+  notes: "Author-developed methodology proposal. Not peer-reviewed. Not legal advice."
