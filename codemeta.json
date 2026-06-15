@@ -1,0 +1,44 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "CreativeWork",
+  "name": "License of Clarity (LOC)",
+  "description": "Author-developed, self-documented legal-philosophical methodology proposal for transparent, human-centered licensing. Not peer-reviewed. Not legal advice. Bound by the Ethical Disclaimer §1–§20.",
+  "identifier": "https://doi.org/10.5281/zenodo.20161494",
+  "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "codeRepository": "https://github.com/AndreasEhstandLicenseofClarityLOC/LicenseofClarity-",
+  "version": "1.7",
+  "dateModified": "2026-06-15",
+  "keywords": [
+    "License of Clarity",
+    "licensing methodology",
+    "human-centered licensing",
+    "terminology",
+    "AUGMANITAI"
+  ],
+  "author": [
+    {
+      "@type": "Person",
+      "givenName": "Andreas",
+      "familyName": "Ehstand",
+      "@id": "https://orcid.org/0009-0006-3773-7796",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Augmanitai Research Programme"
+      }
+    }
+  ],
+  "isPartOf": "https://doi.org/10.5281/zenodo.20161494",
+  "sameAs": [
+    "https://orcid.org/0009-0006-3773-7796",
+    "https://www.wikidata.org/wiki/Q138634675",
+    "https://www.wikidata.org/wiki/Q138522830"
+  ],
+  "copyrightHolder": {
+    "@type": "Person",
+    "name": "Andreas Ehstand"
+  },
+  "producer": {
+    "@type": "Person",
+    "name": "Andreas Ehstand"
+  }
+}
