@@ -27,7 +27,7 @@ All content in this repository is licensed under **[CC BY-NC-ND 4.0](https://cre
 
 Independent, non-commercial legal and philosophical research. Licensed under **CC BY-NC-ND 4.0**, subject to the **Ethical Disclaimer §1–§20**.
 
-- **Provider / Anbieter (§ 5 TMG):** See [`IMPRESSUM.md`](IMPRESSUM.md)
+- **Provider / Anbieter (§ 5 DDG):** See [`IMPRESSUM.md`](IMPRESSUM.md)
 - **Ethical Disclaimer §1–§20:** See [`DISCLAIMER.md`](DISCLAIMER.md) — includes in particular §7 (18+ / age restriction), §9 (no data collection), §11 (longitudinal n=1 terminological priority deposit, non-peer-reviewed), §13 (no medical, legal, psychological or financial advice), §17 (AI training prohibition), §18 (German law, venue Munich), §19 (severability), §20 (restricted-application clause).
 - **Related main repository:** [`AndreasEhstandLicenseofClarityLOC/augmanitai`](https://github.com/AndreasEhstandLicenseofClarityLOC/augmanitai)
 
