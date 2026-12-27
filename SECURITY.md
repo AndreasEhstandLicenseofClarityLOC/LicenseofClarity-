@@ -23,7 +23,7 @@ public issue for sensitive matters; use the email above first.
 ## Response
 
 Reports are reviewed by the author. There is no bug-bounty program. Acknowledgement
-is provided on a best-effort basis; this is a non-commercial, independent research
+is provided on a best-effort basis; this is an independent research
 project.
 
 ## Disclosure
