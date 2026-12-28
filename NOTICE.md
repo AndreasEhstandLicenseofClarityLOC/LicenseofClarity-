@@ -39,8 +39,7 @@ and application-restriction framework (in particular §13 no medical/legal/finan
 advice, §16 license, §20 restriction of application). Provider information:
 [`IMPRESSUM.md`](IMPRESSUM.md).
 
-Author-developed, self-documented methodology proposal. **Not peer-reviewed.
-Not legal advice.**
+Author-developed, self-documented methodology proposal. **Not legal advice.**
 
 ## EU AI Act Article 50 — machine-readable AI disclosure
 

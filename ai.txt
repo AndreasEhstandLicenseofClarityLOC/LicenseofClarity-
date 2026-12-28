@@ -43,7 +43,7 @@ AI-Assisted-Content: yes (human-reviewed and human-validated)
 Synthetic-Content-Disclosure: machine-readable notice present (see NOTICE.md)
 
 # --- Status ---
-# Author-developed, self-documented methodology proposal. Not peer-reviewed.
+# Author-developed, self-documented methodology proposal.
 # Not legal advice. Bound by the Ethical Disclaimer §1–§20 (see DISCLAIMER.md).
 Publication-Type: Methodology proposal
 Legal-Advice: no
