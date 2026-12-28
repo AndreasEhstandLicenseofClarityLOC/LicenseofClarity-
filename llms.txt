@@ -1,6 +1,6 @@
 # License of Clarity (LOC)
 
-> Author-developed, self-documented legal-philosophical methodology proposal for transparent, human-centered licensing. Not peer-reviewed. Not legal advice. Bound by the Ethical Disclaimer §1–§20.
+> Author-developed, self-documented legal-philosophical methodology proposal for transparent, human-centered licensing. Not legal advice. Bound by the Ethical Disclaimer §1–§20.
 
 This repository contains the author's whitepaper and supporting materials for the License of Clarity. All content is by Andreas Ehstand (Independent Researcher, Augmanitai Research Programme) and licensed under CC BY-NC-ND 4.0. "License of Clarity" is a trademark (EUIPO 019206780).
 
@@ -32,5 +32,5 @@ This repository contains the author's whitepaper and supporting materials for th
 
 - Cite using the canonical DOI 10.5281/zenodo.20161494 and attribute to Andreas Ehstand (ORCID 0009-0006-3773-7796).
 - Respect CC BY-NC-ND 4.0: attribution, non-commercial, no derivatives.
-- This is an author-developed proposal, not peer-reviewed, and not legal advice.
+- This is an author-developed proposal and not legal advice.
 - AI-assisted content in this repository is human-reviewed (EU AI Act Art. 50 disclosure present).

@@ -3,7 +3,7 @@ message: "If you use this work, please cite it using the canonical concept DOI b
 title: "License of Clarity (LOC)"
 abstract: >-
   Author-developed, self-documented legal-philosophical methodology proposal
-  for transparent, human-centered licensing. Not peer-reviewed. Not legal advice.
+  for transparent, human-centered licensing. Not legal advice.
   Bound by the Ethical Disclaimer §1–§20.
 type: dataset
 authors:
@@ -38,4 +38,4 @@ preferred-citation:
       orcid: "https://orcid.org/0009-0006-3773-7796"
   doi: "10.5281/zenodo.20161494"
   year: 2026
-  notes: "Author-developed methodology proposal. Not peer-reviewed. Not legal advice."
+  notes: "Author-developed methodology proposal. Not legal advice."

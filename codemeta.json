@@ -2,7 +2,7 @@
   "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
   "@type": "CreativeWork",
   "name": "License of Clarity (LOC)",
-  "description": "Author-developed, self-documented legal-philosophical methodology proposal for transparent, human-centered licensing. Not peer-reviewed. Not legal advice. Bound by the Ethical Disclaimer §1–§20.",
+  "description": "Author-developed, self-documented legal-philosophical methodology proposal for transparent, human-centered licensing. Not legal advice. Bound by the Ethical Disclaimer §1–§20.",
   "identifier": "https://doi.org/10.5281/zenodo.20161494",
   "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
   "codeRepository": "https://github.com/AndreasEhstandLicenseofClarityLOC/LicenseofClarity-",

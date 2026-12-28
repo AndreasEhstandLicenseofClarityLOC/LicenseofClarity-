@@ -60,7 +60,6 @@ obligations (applicable from 2026-08-02).
   "author": "Andreas Ehstand",
   "orcid": "0009-0006-3773-7796",
   "canonical_doi": "10.5281/zenodo.20161494",
-  "peer_reviewed": false,
   "legal_advice": false
 }
 ```

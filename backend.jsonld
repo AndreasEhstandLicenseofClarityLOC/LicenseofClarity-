@@ -4,7 +4,7 @@
   "name": "License of Clarity (LOC)",
   "alternateName": "LOC",
   "headline": "License of Clarity — author-developed methodology for transparent, human-centered licensing",
-  "description": "Author-developed, self-documented legal-philosophical methodology proposal for transparent, human-centered licensing. Not peer-reviewed. Not legal advice. Bound by the Ethical Disclaimer §1–§20.",
+  "description": "Author-developed, self-documented legal-philosophical methodology proposal for transparent, human-centered licensing. Not legal advice. Bound by the Ethical Disclaimer §1–§20.",
   "url": "https://github.com/AndreasEhstandLicenseofClarityLOC/LicenseofClarity-",
   "identifier": "https://doi.org/10.5281/zenodo.20161494",
   "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
@@ -34,7 +34,7 @@
     "@type": "Person",
     "name": "Andreas Ehstand"
   },
-  "creativeWorkStatus": "Author-developed working paper; not peer-reviewed",
+  "creativeWorkStatus": "Author-developed working paper",
   "keywords": "License of Clarity, licensing methodology, human-centered licensing, terminology, AUGMANITAI",
   "disambiguatingDescription": "\"License of Clarity\" is a registered trademark (EUIPO 019206780). Content is AI-assisted and human-reviewed (EU AI Act Art. 50)."
 }

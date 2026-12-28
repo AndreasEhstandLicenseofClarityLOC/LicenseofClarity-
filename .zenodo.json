@@ -1,6 +1,6 @@
 {
   "title": "License of Clarity (LOC) — Methodology Working Notes",
-  "description": "Author-developed, self-documented legal-philosophical methodology proposal for transparent, human-centered licensing. Author-developed working notes; not peer-reviewed; not legal advice. Bound by the Ethical Disclaimer (sections 1 to 20). Metadata-refinement convention applies.",
+  "description": "Author-developed, self-documented legal-philosophical methodology proposal for transparent, human-centered licensing. Author-developed working notes; not legal advice. Bound by the Ethical Disclaimer (sections 1 to 20). Metadata-refinement convention applies.",
   "upload_type": "publication",
   "publication_type": "workingpaper",
   "access_right": "restricted",
@@ -32,5 +32,5 @@
       "scheme": "doi"
     }
   ],
-  "notes": "Author-developed methodology proposal. Not peer-reviewed. Not legal advice. AI-assisted content; reviewed and validated by the human author (EU AI Act Art. 50 transparency)."
+  "notes": "Author-developed methodology proposal. Not legal advice. AI-assisted content; reviewed and validated by the human author (EU AI Act Art. 50 transparency)."
 }
